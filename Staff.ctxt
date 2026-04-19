@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Staff
+comment1.params=id\ name\ basicSalary\ collegeName\ workingHours\ ratePerHour
+comment1.target=Staff(int,\ java.lang.String,\ double,\ java.lang.String,\ double,\ double)
+comment2.params=
+comment2.target=double\ calculateTotalSalary()
+comment3.params=
+comment3.target=void\ displayPeople()
+numComments=4
